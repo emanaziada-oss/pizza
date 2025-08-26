@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- for bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- for font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+
+
+    <style>
+        body {
+            font-family: "Caveat", cursive;
+            font-optical-sizing: auto;
+            font-weight: 600;
+            font-style: normal;
+
+            /* background-color: black; */
+
+        }
+
+        header {
+            background-image: url(img/Pizza.jpg);
+            background-size: cover;
+            height: 100vh;
+
+        }
+
+        .nav-item {
+            display: inline-block;
+        }
+        a:hover {
+            background-color: black;
+        }
+        .crust {
+            font-size: 50px;
+            color: rgb(255, 255, 255);
+        }
+        .crust button:hover {
+            color: rgb(255, 255, 255);
+            background-color: black;
+        }
+        .about {
+            background-color: #bd6761;
+        }
+        .about img {
+            width: 60vw;
+        }
+        footer{
+            height: 30vh;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="position-relative">
+        <nav class="navbar navbar-expand-lg change-hover sticky-top "
+            style="background-color: rgba(153, 153, 153, 0.5);">
+            <div class="container-fluid ">
+                <p class="navbar-brand fs-1 fw-bold h1 text-white">pizza</p>
+                <button class="navbar-toggler bg-body-tertiary" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" aria-disabled="true">Disabled</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- <div class=" my-auto text-center "> -->
+        <div class="crust h-50  flex-column d-flex justify-content-center align-items-center">
+            <p>THIN</p>
+            <p>CRUST</p>
+            <p>PIZZA</p>
+
+            <button class="fs-2 rounded-4 p-2 border-0">LET ME SEE THE MENU</button>
+        </div>
+        <div class="position-absolute bottom-0 container">
+            <span class="bg-white px-3">OPEN FROM 10am TO 12pm</span>
+        </div>
+    </header>
+
+    <!--  -->
+    <section class="text-white  bg-dark">
+        <div class="container">
+            <h2 class="text-center text-white py-5">THE MENU</h2>
+
+            <!-- the menu -->
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active " id="home-tab" data-bs-toggle="tab" data-bs-target="#home"
+                        type="button" role="tab">PIZZA</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link " id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile"
+                        type="button" role="tab">SALADS</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact"
+                        type="button" role="tab">STARTER</button>
+                </li>
+            </ul>
+
+            <!--  content -->
+            <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active p-3" id="home" role="tabpanel">
+                    <!-- pizza -->
+                    <div id="pizza" class="py-3" style="background-color: rgba(153, 153, 153, 0.5);">
+                        <div class="position-relative p-3">
+                            <h3>MERGHERITA</h3>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$12.5</span>
+                        </div>
+                        <div class="position-relative p-3">
+                            <h3>MERGHERITA</h3>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$10.5</span>
+                        </div>
+                        <div class="position-relative p-3">
+                            <h3>MERGHERITA</h3>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$20.5</span>
+                        </div>
+                        <div class="position-relative p-3">
+                            <div class="position-relative">
+                                <h3>MERGHERITA</h3>
+                                <span class="bg-danger position-absolute px-3 mx-1 rounded-1 "
+                                    style="left:150px; top:2px">HOT
+                                    !</span>
+                            </div>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$15.5</span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="tab-pane fade p-3" id="profile" role="tabpanel">
+                    <!-- salad -->
+                    <div id="salad" class="py-3" style="background-color: rgba(153, 153, 153, 0.5);">
+                        <div class="position-relative p-3">
+                            <div class="position-relative">
+                                <h3>MERGHERITA</h3>
+                                <span class="bg-dark position-absolute px-3 mx-1 rounded-1 "
+                                    style="left:150px; top:2px">popular
+                                </span>
+                            </div>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$12.5</span>
+                        </div>
+                        <div class="position-relative p-3">
+                            <h3>MERGHERITA</h3>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$12</span>
+                        </div>
+                        <div class="position-relative p-3">
+                            <h3>MERGHERITA</h3>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$18</span>
+                        </div>
+                        <div class="position-relative p-3">
+                            <h3>MERGHERITA</h3>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$15.5</span>
+                        </div>
+
+
+                    </div>
+                </div>
+                <div class="tab-pane fade p-3" id="contact" role="tabpanel">
+                    <!-- starter -->
+                    <div id="starter" class="py-3" style="background-color: rgba(153, 153, 153, 0.5);">
+                        <div class="position-relative p-3">
+                            <h3>MERGHERITA</h3>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$22.5</span>
+                        </div>
+                        <div class="position-relative p-3">
+                            <h3>MERGHERITA</h3>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$52.5</span>
+                        </div>
+                        <div class="position-relative p-3">
+                            <h3>MERGHERITA</h3>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$23.5</span>
+                        </div>
+                        <div class="position-relative p-3">
+                            <div class="position-relative">
+                                <h3>MERGHERITA</h3>
+                                <span class="bg-danger position-absolute px-3 mx-1 rounded-1 "
+                                    style="left:150px; top:2px">HOT
+                                    !</span>
+                            </div>
+                            <P>FRESH TOMATOES,FRESH MOZZARALLA, FRASH BASIL</P>
+                            <span class="fs-2 position-absolute top-0 end-0 py-2 px-5">$12.5</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="about">
+        <div class="container">
+            <h2 class="text-center text-white py-5">ABOUT</h2>
+            <p class="text-white fs-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores pariatur ipsum,
+                neque tempora est totam
+                tenetur adipisci, nihil laborum aut aliquam modi non sint dolore iusto vitae aperiam, impedit nobis?</p>
+        </div>
+        <div class="text-center ">
+            <img src="img/Screenshot 2025-08-14 143531.png" class="my-5" alt="">
+        </div>
+    </section>
+
+    <!-- contact -->
+    <section class="bg-secondary">
+        <div class="container pb-5">
+            <h2 class="text-center text-white py-5">CONTACT</h2>
+
+            <div>
+                <form class="row g-3">
+                    <div class="col-md-12">
+                        <input type="text" class="form-control is-invalid" id="validationServer03"
+                            aria-describedby="validationServer03Feedback" placeholder="NAME" required>
+                        <div id="validationServer03Feedback" class="invalid-feedback">
+                            Please provide a valid name.
+                        </div>
+
+                    </div>
+                    <div class="col-md-12">
+                        <!-- <label for="inputPassword4" class="form-label">Password</label> -->
+                        <input type="number" class="form-control" id="num">
+                    </div>
+                    <div class="col-12">
+                        <!-- <label for="inputAddress" class="form-label">Address</label> -->
+                        <input type="date" class="form-control" id="date">
+                    </div>
+                    <div class="mb-3 col-md-12">
+                        <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" placeholder="MESSAGE"></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-light w-100">SEND MESSAGE</button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+<footer class="bg-dark">
+    <div class="d-flex h-100 justify-content-center align-items-center text-white">
+        <p>POWER BY W3.CSS</p>
+    </div>
+</footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
